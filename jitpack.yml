@@ -1,0 +1,4 @@
+jdk:
+  - openjdk17
+install:
+  - ./gradlew :tilting-sheet:publishToMavenLocal --no-daemon
